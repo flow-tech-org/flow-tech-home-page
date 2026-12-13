@@ -82,5 +82,5 @@ function normalizeNewsItem(item: MicroCmsContent): NewsItem {
 }
 
 function stripHtml(value: string) {
-  return value.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+  return value.replace(/[<>]/g, '').replace(/\s+/g, ' ').trim();
 }
